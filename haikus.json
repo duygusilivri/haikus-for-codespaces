@@ -18,5 +18,26 @@
     {
         "text": "same plot as before,\nso why is it still awesome?\ni think it's the hat",
         "image": "linktocat.jpg"
+    },
+    {
+        "text": "late night shipping code,\ntabs and spaces made a truce,\ngreen checks glow at dawn",
+        "image": "Robotocat.jpeg"
+    },
+    {
+        "text": "cursor softly blinks,\ncoffee cools beside the keys,\none more tiny fix",
+        "image": "vinyltocat.jpeg"
+    },
+    {
+        "text": "clouds drift over builds,\ncontainers wake one by one,\nbranches bloom like spring",
+        "image": "snowtocat_final.jpg"
+    },
+    {
+        "text": "pull request at noon,\nkind comments guide the next pass,\nmerge brings quiet joy",
+        "image": "linktocat.jpg"
+    },
+    {
+        "text": "tests whisper all clear,\nterminal sings done done done,\nweekend starts with git",
+        "image": "puddle_jumper_octodex.jpg"
     }
+
 ]
